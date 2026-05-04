@@ -1,0 +1,24 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: booking-service
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mariadb://localhost:3306/movie_booking_db}
+    username: root
+    password: root
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  rabbitmq:
+    host: 172.20.10.4
+    port: 5672
+    username: user
+    password: password
+
+logging:
+  level:
+    root: INFO
+    com.movie.ticket: DEBUG
